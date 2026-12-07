@@ -3,6 +3,6 @@
 Repository dedicated to tracking and unlocking GitHub Profile Achievements.
 
 ## Achievements Unlocked Here
-- [ ] Quickdraw
-- [ ] YOLO
+- [x] Quickdraw
+- [x] YOLO
 - [ ] Pull Shark
